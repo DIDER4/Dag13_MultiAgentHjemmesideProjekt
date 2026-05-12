@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Generated output
+genereret_hjemmeside.html
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

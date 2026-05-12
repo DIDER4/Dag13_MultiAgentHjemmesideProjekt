@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LynHjemmesiden - Tømrer for private kunder</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap">
+    <style>
+        /* Design-tokens */
+        :root {
+            --primary: #1A73FF;
+            --accent: #8E24AA;
+            --bg: #F7F7F7;
+            --surface: #FFFFFF;
+            --text: #333333;
+        }
+
+        /* Global styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg);
+            color: var(--text);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: bold;
+            line-height: 1.2;
+        }
+
+        p {
+            margin-bottom: 1em;
+        }
+
+        /* Hero section */
+        .hero-section {
+            background-image: linear-gradient(to bottom, var(--primary), var(--bg));
+            padding: 10rem 0;
+            text-align: center;
+        }
+        .hero-section h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.5em;
+        }
+        .hero-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2em;
+        }
+
+        /* Services section */
+        .services-section {
+            padding: 5rem 0;
+        }
+        .service-card {
+            background-color: var(--surface);
+            border-radius: 0.5rem;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2em;
+            padding: 2rem;
+            width: calc(33% - 20px);
+        }
+        .service-card h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-top: 0;
+        }
+        .service-card p {
+            font-size: 1.2rem;
+            margin-bottom: 1em;
+        }
+
+        /* About section */
+        .about-section {
+            padding: 5rem 0;
+            background-color: var(--bg);
+        }
+        .about-section h2 {
+            font-size: 2.5rem;
+            color: var(--text);
+            margin-bottom: 0.5em;
+        }
+        .about-section p {
+            font-size: 1.2rem;
+            margin-bottom: 2em;
+        }
+
+        /* Contact section */
+        .contact-section {
+            padding: 5rem 0;
+            background-color: var(--bg);
+        }
+        .cta-button {
+            background-color: var(--primary);
+            border: none;
+            border-radius: 0.5rem;
+            color: var(--surface);
+            font-size: 1.2rem;
+            margin-top: 2em;
+            padding: 1rem 2rem;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header class="hero-section">
+        <h1>LynHjemmesiden - Tømrer for private kunder</h1>
+        <p>Mørkeblå og lila farver er inspirationskilderne bag vores design.</p>
+    </header>
+    <main>
+        <section class="services-section">
+            <div class="service-card">
+                <h3>Tørrsætning</h3>
+                <p>Vores tørrsætningsudstyr sikrer at dit hjem er opkaldt på kortest mulgt tid.</p>
+            </div>
+            <div class="service-card">
+                <h3>Reparatørarbejde</h3>
+                <p>Vores uddannede fagfolk vil løse dine problematikker i samtiden.</p>
+            </div>
+            <div class="service-card">
+                <h3>Komplet renovationer</h3>
+                <p>Vi kan assistere dig med hele processen, fra design til afslutning.</p>
+            </div>
+        </section>
+        <section class="about-section">
+            <h2>Om os</h2>
+            <p>LynHjemmesiden står på en solid fundament af åndelighed og dygtighed.</p>
+            <p>Vi er dedikeret til at give dig den bedste service uden forventninger!</p>
+        </section>
+    </main>
+    <footer class="contact-section">
+        <h2>Kontakt os</h2>
+        <p>Du kan kontakte os på vores hjemmeside eller via mail.</p>
+        <a href="#" class="cta-button">KONTAKT OS I DAG</a>
+    </footer>
+</body>
+</html>
